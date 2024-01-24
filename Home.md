@@ -12,3 +12,5 @@ This is **bold** and _italic_
 ***
 
 `code snippet`
+
+# Heading 1
